@@ -1,6 +1,5 @@
 ## GitHub Analytics
-
-![GitHub Metrics](./github-metrics.svg)  # 💫 About Me:
+💫 About Me:
 AI & ML student with a strong foundation in Python, SQL, and DBMS, actively working on Generative AI applications and LLM-based solutions. A fast learner and quick adopter of new technologies, open to challenging internship opportunities to build real-world impact.
 
 
